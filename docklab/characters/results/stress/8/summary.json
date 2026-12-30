@@ -1,0 +1,23 @@
+{
+  "split": "stress",
+  "version": 8,
+  "n": 128,
+  "start": 40000,
+  "stress": true,
+  "pairs": 128,
+  "ears": {
+    "ok": 256
+  },
+  "timeouts": 0,
+  "warnings": 0,
+  "mean_seconds": 15.858,
+  "numpy": "2.3.3",
+  "mujoco": "3.2.7",
+  "files": {
+    "policy499.py": "a1ad8a1ed0d3a05558c14fa734b7aa6ac92e338c261db2ba3e00f05fb10622ed",
+    "score.py": "3713c372b4d7a70d8af895158dde362817e4dddafcbff2a2694f08758211884e",
+    "../policy.py": "fa9557816673b8f2284987926c8366bd71785b9d5733536de3379194796accbe",
+    "../scene.py": "5be6f8879e177aee0a75674d7fe9d3662c74575b32492547de8a452b7c768bd0",
+    "../experiment.py": "e0fdabe3adb18c9b9e9cae551f64f3857f82aa4b7b5ba841cb80ec047ea0607b"
+  }
+}

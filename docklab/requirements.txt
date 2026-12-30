@@ -1,0 +1,4 @@
+# MuJoCo integration + score verification, Python 3.11
+mujoco==3.2.7
+numpy==2.3.3
+Pillow==11.3.0

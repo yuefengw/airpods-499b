@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+docklab/pods.glb
+docklab/characters/rerun/
+docklab/characters/qc*.jpg
+docklab/characters/live.mp4
+docklab/characters/replay.mp4
